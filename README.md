@@ -1,23 +1,12 @@
+# Small Business Financial Dashboard: Furniture Workshop
+
+**Deliverables:** [Power BI dashboard (PDF)](Small%20Retailer%20Dashboard.pdf) · [Google Sheets version (PDF)](Small%20Retailer%20GS%20Analysis.pdf)
+
+> **Confidentiality:** this was a real pro bono project for a small business. All data shown here (products, channels and amounts) is fictitious and has been modified to protect the client.
+
 ## 📌 Project Summary
 
-A small creative workshop needed a simple, visual tool to understand their sales, costs, and profitability. This project provides a dashboard tailored to non-financial users, helping them track key business metrics.
-
-**Important Notice:** All data is fictitious.
-
-## 🎯 Target Audience
-
-This tool was designed for non-financial users in small creative businesses who need a simple yet insightful view of their performance, without relying on complex accounting tools.
-
----
-
-## 📝 Full Project Description
-
-📊 **Project:** Dashboard for a Small Furniture Manufacturer  
-**Objective:**  
-Design and build a dashboard to help a small furniture manufacturer gain insights into their sales, costs, and profitability.  
-
-**Important Notice:**  
-All data used in this project (products, channels, and amounts) is fictitious and has been modified to preserve confidentiality.
+A small furniture workshop needed a simple, visual tool to understand their sales, costs, and profitability. This project provides a dashboard tailored to non-financial users, helping the founders track key business metrics without relying on complex accounting tools.
 
 ### 🏷️ Context  
 A small furniture workshop (run by 2 creative-minded founders, no employees) designs and produces a range of handcrafted items such as lamps, sofas, and tables. They sell:
