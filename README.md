@@ -2,7 +2,7 @@
 
 A real pro bono project for a two-person furniture workshop, built in two phases: first **what they sell, where, when and with what margin**, then **what they actually earn and where to focus**.
 
-**Deliverables:** [Phase 1: Power BI dashboard (PDF)](Small%20Retailer%20Dashboard.pdf) · [Phase 1: Google Sheets version (PDF)](Small%20Retailer%20GS%20Analysis.pdf) · [Phase 2: profit and capacity workbook (.xlsx)](Phase%202%20-%20Profit%20and%20Capacity.xlsx)
+**Deliverables:** [Phase 1: Power BI dashboard (PDF)](Small%20Retailer%20Dashboard.pdf) · [Phase 1: Google Sheets version (PDF)](Small%20Retailer%20GS%20Analysis.pdf) · Phase 2: profit and capacity workbook, [open in browser](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FNassaux%2FSmall-Business-Financial-Dashboard%2Fmain%2FPhase%25202%2520-%2520Profit%2520and%2520Capacity.xlsx) or [download (.xlsx)](Phase%202%20-%20Profit%20and%20Capacity.xlsx)
 
 > **Confidentiality:** all data shown here (products, channels and amounts) is fictitious and has been modified to protect the client.
 
@@ -41,6 +41,16 @@ What it found:
 3. **The channel matters more than the product.** A table sold directly earns **€470 per hour of building**; the same table through Store 1 earns €190, and a lamp through Store 1 just €44. Partner stores bring visibility, but direct sales pay for the founders' time.
 4. **Building time is the real constraint.** The founders also design, sell, network, handle logistics and do the finances, so assume 30% of their time goes to building: about 96 hours a month for two. Sales used 27% of that on average and 52% in the busiest month (March).
 5. **A ceiling to plan around.** The what-if planner shows that with today's product and channel mix, building time caps operating profit at about **€16.7K a month**. Beyond that the options are higher prices, more tables sold direct (the best pay per hour), or help in the workshop.
+
+**Inside the workbook.** The monthly P&L turns gross margin into operating profit and tracks building time:
+
+![Monthly P&L sheet](images/phase2-monthly-pl.png)
+
+The what-if planner works backwards from a profit goal: set the goal, a price change and the product and channel mix, and it returns the sales and building hours needed, with a verdict:
+
+![What-if planner sheet](images/phase2-what-if-planner.png)
+
+**[Open the workbook in your browser](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FNassaux%2FSmall-Business-Financial-Dashboard%2Fmain%2FPhase%25202%2520-%2520Profit%2520and%2520Capacity.xlsx)** (no download, all sheets). Or [download it](Phase%202%20-%20Profit%20and%20Capacity.xlsx) to try your own numbers: it opens in Excel or Google Sheets (File > Import).
 
 **Workbook sheets:** Settings (prices, costs, commissions, fixed costs, founders' time) · Sales (the log, with automatic checks) · Monthly P&L · Per hour of work · Break-even · What-if planner (profit goal → sales and building hours needed) · Checks.
 
