@@ -26,21 +26,21 @@ The brief was a tool the founders could use themselves, without any finance back
 - **Google Sheets** is the founders' everyday tool: free, shared, and easy to update after each sale. Charts and pivot tables give the overview.
 - **Power BI** (connected to Excel) is the richer version, with filters for deeper questions.
 
-**Note on margins:** phase 1 shows **gross margin**: price minus materials and labour. It deliberately leaves out rent and other running costs to keep the first version simple. That's the first thing phase 2 adds.
+**Note on margins:** phase 1 shows **gross margin** on VAT-inclusive prices: price minus materials and labour. It deliberately leaves out VAT, rent and other running costs to keep the first version simple. That's the first thing phase 2 corrects.
 
 ## Phase 2: what they really earn, and where to focus
 
-Once the founders were comfortable with the basics, phase 2 answers the next questions in a single workbook that opens in Google Sheets: [`Phase 2 - Profit and Capacity.xlsx`](Phase%202%20-%20Profit%20and%20Capacity.xlsx). It uses the same sales log. Prices, costs, commissions and capacity sit on one Settings sheet, and every figure is a formula, so it updates as sales are added.
+Once the founders were comfortable with the basics, phase 2 answers the next questions in a single workbook that opens in Google Sheets: [`Phase 2 - Profit and Capacity.xlsx`](Phase%202%20-%20Profit%20and%20Capacity.xlsx). It uses the same sales log. Prices are entered as customers pay them, including 21% Belgian VAT, and every revenue figure is shown excluding VAT. Prices, costs, commissions, VAT and capacity sit on one Settings sheet, and every figure is a formula, so it updates as sales are added.
 
 ![Phase 2 summary](images/phase2-summary.png)
 
 What it found:
 
-1. **Check the data first.** 6 of the 20 sales don't match the agreed price list or store commission. Two lamps were entered at €2,500 instead of €500, and Store 2 appears at both 35% and 50%. At list prices and agreed commissions, net revenue is **€40.3K, not €44.9K (10% lower)**. The workbook now flags these rows automatically, so the founders can confirm or correct each one.
-2. **The business covers its fixed costs easily.** With illustrative fixed costs of €1,150 a month (rent, utilities, insurance, tools, marketing, accountant), about **one sale a month** breaks even. They average 4.3.
-3. **The channel matters more than the product.** A table sold directly earns **€470 per hour of building**; the same table through Store 1 earns €190, and a lamp through Store 1 just €44. Partner stores bring visibility, but direct sales pay for the founders' time.
+1. **Check the data first.** 6 of the 20 sales don't match the agreed price list or store commission. Two lamps were entered at €2,500 instead of €500, and Store 2 appears at both 35% and 50%. At list prices and agreed commissions, net revenue excluding VAT is **€33.3K, not €37.1K (10% lower)**. The workbook now flags these rows automatically, so the founders can confirm or correct each one.
+2. **The business covers its fixed costs easily.** Once VAT is taken out, the six months bring €37.1K of revenue and €22.1K of contribution after materials and labour. With illustrative fixed costs of €1,150 a month (rent, utilities, insurance, tools, marketing, accountant), **1.4 sales a month** break even. They average 4.3.
+3. **The channel matters more than the product.** A table sold directly earns **€373 per hour of building**; the same table through Store 1 earns €141, and a lamp through Store 1 just €30. Partner stores bring visibility, but direct sales pay for the founders' time.
 4. **Building time is the real constraint.** The founders also design, sell, network, handle logistics and do the finances, so assume 30% of their time goes to building: about 96 hours a month for two. Sales used 27% of that on average and 52% in the busiest month (March).
-5. **A ceiling to plan around.** The what-if planner shows that with today's product and channel mix, building time caps operating profit at about **€16.7K a month**. Beyond that the options are higher prices, more tables sold direct (the best pay per hour), or help in the workshop.
+5. **A ceiling to plan around.** The what-if planner shows that with today's product and channel mix, building time caps operating profit at about **€12K a month**. Beyond that the options are higher prices, more tables sold direct (the best pay per hour), or help in the workshop.
 
 **Inside the workbook.** The monthly P&L turns gross margin into operating profit and tracks building time:
 
@@ -55,6 +55,8 @@ The what-if planner works backwards from a profit goal: set the goal, a price ch
 **Workbook sheets:** Settings (prices, costs, commissions, fixed costs, founders' time) · Sales (the log, with automatic checks) · Monthly P&L · Per hour of work · Break-even · What-if planner (profit goal → sales and building hours needed) · Checks.
 
 Fixed costs and the founders' time split are illustrative assumptions, clearly marked as such in the workbook, to be replaced with their real figures.
+
+**Recommended setup for the founders:** for a two-person business, a Google Form to log each sale from a phone (dropdowns prevent typing errors), feeding the Google Sheet with the phase 2 logic, and a free Looker Studio dashboard shared with the two of them. Power BI was built for richer analysis, but sharing it securely needs paid licences.
 
 ## 💡 Next steps (when the founders need them)
 
