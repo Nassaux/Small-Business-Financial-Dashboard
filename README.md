@@ -1,68 +1,57 @@
 # Small Business Financial Dashboard: Furniture Workshop
 
-**Deliverables:** [Power BI dashboard (PDF)](Small%20Retailer%20Dashboard.pdf) · [Google Sheets version (PDF)](Small%20Retailer%20GS%20Analysis.pdf)
+A real pro bono project for a two-person furniture workshop, built in two phases: first **what they sell, where, when and with what margin**, then **what they actually earn and where to focus**.
 
-> **Confidentiality:** this was a real pro bono project for a small business. All data shown here (products, channels and amounts) is fictitious and has been modified to protect the client.
+**Deliverables:** [Phase 1: Power BI dashboard (PDF)](Small%20Retailer%20Dashboard.pdf) · [Phase 1: Google Sheets version (PDF)](Small%20Retailer%20GS%20Analysis.pdf) · [Phase 2: profit and capacity workbook (.xlsx)](Phase%202%20-%20Profit%20and%20Capacity.xlsx)
 
-## 📌 Project Summary
+> **Confidentiality:** all data shown here (products, channels and amounts) is fictitious and has been modified to protect the client.
 
-A small furniture workshop needed a simple, visual tool to understand their sales, costs, and profitability. This project provides a dashboard tailored to non-financial users, helping the founders track key business metrics without relying on complex accounting tools.
+![Phase 1: Power BI overview](images/phase1-powerbi-overview.png)
 
-### 🏷️ Context  
-A small furniture workshop (run by 2 creative-minded founders, no employees) designs and produces a range of handcrafted items such as lamps, sofas, and tables. They sell:
-- Through their own store  
-- Via ad hoc, one-off orders  
-- And recently through two third-party stores  
+## 📌 The client
 
-With growing demand, the founders are increasingly aware that they lack visibility into their production costs, total revenue, and overall profitability.
+Two founders design and make handcrafted lamps, sofas and tables, with no employees. They sell through their own store, one-off orders, and two partner stores that take a commission. Demand was growing, but they had no clear view of their revenue, production costs or profit.
 
-I was asked to create a user-friendly tool to help them understand:
-- How much they’re selling  
-- What their production costs are  
-- Whether they’re making a profit — and if so, where and how much  
+The brief was a tool the founders could use themselves, without any finance background: **what did we sell, where, when, for how much, and are we making money?**
 
-### 🧠 Scope of the Project
+## Phase 1: see the business (2025)
 
-**🎯 Goals**
-- Enable the founders to track key business metrics  
-- Help them understand profitability  
-- Build something visually clear, even for someone with no financial background  
+**Start from the unit economics.** Each product's cost is built from its materials and the hours it takes, so the founders can see where the money goes:
 
-**🧰 Tools & Technology**
-- **Google Sheets:**  
-  Used as the main input tool, since both founders can access and update it collaboratively for free. Charts and pivot tables make the output easy to read.  
-- **Microsoft Excel + Power BI (Secondary version):**  
-  For improved aesthetics and dynamic filtering capabilities, a more advanced dashboard was also built using Power BI connected to Excel.  
+![Unit cost per product](images/phase1-unit-costs.png)
 
----
+**Then track every sale:** revenue, production cost, profit and margin by product, by channel and by month, with filters for each.
 
-### 📁 Data Tracked
+**Two tools for two needs:**
+- **Google Sheets** is the founders' everyday tool: free, shared, and easy to update after each sale. Charts and pivot tables give the overview.
+- **Power BI** (connected to Excel) is the richer version, with filters for deeper questions.
 
-The dashboard includes metrics such as:
-- **Total Revenue**  
-- **Cost of Production**, broken down into:
-  - Material Costs  
-  - Labor Costs per hour  
-- **Profit & Profit Margin**  
-- **Units Sold by:**
-  - Product  
-  - Sales Channel  
-  - Invoice  
-- **Time-based Analysis:**
-  - Revenue and profit per month, quarter, and year  
+**Note on margins:** phase 1 shows **gross margin**: price minus materials and labour. It deliberately leaves out rent and other running costs to keep the first version simple. That's the first thing phase 2 adds.
 
----
+## Phase 2: what they really earn, and where to focus
 
-### 💡 Future Improvements
+Once the founders were comfortable with the basics, phase 2 answers the next questions in a single workbook that opens in Google Sheets: [`Phase 2 - Profit and Capacity.xlsx`](Phase%202%20-%20Profit%20and%20Capacity.xlsx). It uses the same sales log. Prices, costs, commissions and capacity sit on one Settings sheet, and every figure is a formula, so it updates as sales are added.
 
-This dashboard is intended as a first step toward providing business insights for the founders. Future updates will aim to enhance data structure and expand visibility into operational and financial flows:
+![Phase 2 summary](images/phase2-summary.png)
 
-- **Order Grouping (Shipping Batches):**  
-  Introduce a system to group multiple product orders under a single shipping order using a unique order ID.  
+What it found:
 
-- **Client Identification:**  
-  Add an optional client name field to better track custom or repeat buyers.  
+1. **Check the data first.** 6 of the 20 sales don't match the agreed price list or store commission. Two lamps were entered at €2,500 instead of €500, and Store 2 appears at both 35% and 50%. At list prices and agreed commissions, net revenue is **€40.3K, not €44.9K (10% lower)**. The workbook now flags these rows automatically, so the founders can confirm or correct each one.
+2. **The business covers its costs easily.** With illustrative fixed costs of €1,150 a month (rent, utilities, insurance, tools, marketing, accountant), about **one sale a month** breaks even. They average 4.3.
+3. **The channel matters more than the product.** A table sold directly earns **€470 per hour of work**; the same table through Store 1 earns €190, and a lamp through Store 1 just €44. Partner stores bring visibility, but direct sales pay for the founders' time.
+4. **The workshop is mostly idle.** Sales used about 26 hours of work a month, **13% of an assumed 200-hour capacity**. Growth depends on selling more, not producing more: the spare hours alone could make around 35 more tables a month.
 
-- **Bank Account Tracking:**  
-  Add a field to tag each sale with the receiving bank account to improve clarity on revenue distribution.  
+**Workbook sheets:** Settings (prices, costs, commissions, fixed costs, capacity) · Sales (the log, with automatic checks) · Monthly P&L · Per hour of work · Break-even · Checks.
 
+Fixed costs and capacity are illustrative assumptions, clearly marked as such in the workbook, to be replaced with the founders' real figures.
+
+## 💡 Next steps
+
+- **Order IDs:** group several products shipped together under one order.
+- **Client names (optional):** track repeat and custom buyers.
+- **Receiving bank account:** see where each payment lands.
+- **Pricing what-ifs:** test a price change or a new store commission before agreeing to it.
+
+## 🧰 Tools
+
+Google Sheets · Microsoft Excel · Power BI · Python (openpyxl, to build the phase 2 workbook)
