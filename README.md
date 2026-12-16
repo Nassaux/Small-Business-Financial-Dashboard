@@ -37,20 +37,21 @@ Once the founders were comfortable with the basics, phase 2 answers the next que
 What it found:
 
 1. **Check the data first.** 6 of the 20 sales don't match the agreed price list or store commission. Two lamps were entered at €2,500 instead of €500, and Store 2 appears at both 35% and 50%. At list prices and agreed commissions, net revenue is **€40.3K, not €44.9K (10% lower)**. The workbook now flags these rows automatically, so the founders can confirm or correct each one.
-2. **The business covers its costs easily.** With illustrative fixed costs of €1,150 a month (rent, utilities, insurance, tools, marketing, accountant), about **one sale a month** breaks even. They average 4.3.
-3. **The channel matters more than the product.** A table sold directly earns **€470 per hour of work**; the same table through Store 1 earns €190, and a lamp through Store 1 just €44. Partner stores bring visibility, but direct sales pay for the founders' time.
-4. **The workshop is mostly idle.** Sales used about 26 hours of work a month, **13% of an assumed 200-hour capacity**. Growth depends on selling more, not producing more: the spare hours alone could make around 35 more tables a month.
+2. **The business covers its fixed costs easily.** With illustrative fixed costs of €1,150 a month (rent, utilities, insurance, tools, marketing, accountant), about **one sale a month** breaks even. They average 4.3.
+3. **The channel matters more than the product.** A table sold directly earns **€470 per hour of building**; the same table through Store 1 earns €190, and a lamp through Store 1 just €44. Partner stores bring visibility, but direct sales pay for the founders' time.
+4. **Building time is the real constraint.** The founders also design, sell, network, handle logistics and do the finances, so assume 30% of their time goes to building: about 96 hours a month for two. Sales used 27% of that on average and 52% in the busiest month (March).
+5. **A ceiling to plan around.** The what-if planner shows that with today's product and channel mix, building time caps operating profit at about **€16.7K a month**. Beyond that the options are higher prices, more tables sold direct (the best pay per hour), or help in the workshop.
 
-**Workbook sheets:** Settings (prices, costs, commissions, fixed costs, capacity) · Sales (the log, with automatic checks) · Monthly P&L · Per hour of work · Break-even · Checks.
+**Workbook sheets:** Settings (prices, costs, commissions, fixed costs, founders' time) · Sales (the log, with automatic checks) · Monthly P&L · Per hour of work · Break-even · What-if planner (profit goal → sales and building hours needed) · Checks.
 
-Fixed costs and capacity are illustrative assumptions, clearly marked as such in the workbook, to be replaced with the founders' real figures.
+Fixed costs and the founders' time split are illustrative assumptions, clearly marked as such in the workbook, to be replaced with their real figures.
 
-## 💡 Next steps
+## 💡 Next steps (when the founders need them)
 
+- **Time tracking:** replace the assumed 30% building share with a few weeks of real hours, by activity.
 - **Order IDs:** group several products shipped together under one order.
 - **Client names (optional):** track repeat and custom buyers.
 - **Receiving bank account:** see where each payment lands.
-- **Pricing what-ifs:** test a price change or a new store commission before agreeing to it.
 
 ## 🧰 Tools
 
