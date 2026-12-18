@@ -1,6 +1,6 @@
 # Small Business Financial Dashboard: Furniture Workshop
 
-A real pro bono project for a two-person furniture workshop, built in two phases: first **what they sell, where, when and with what margin**, then **what they actually earn and where to focus**.
+A real project for a two-person furniture workshop, built in two phases: first **what they sell, where, when and with what margin**, then **what they actually earn and where to focus**.
 
 **Deliverables:** [Phase 1: Power BI dashboard (PDF)](Small%20Retailer%20Dashboard.pdf) · [Phase 1: Google Sheets version (PDF)](Small%20Retailer%20GS%20Analysis.pdf) · Phase 2: profit and capacity workbook, [open in browser](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FNassaux%2FSmall-Business-Financial-Dashboard%2Fmain%2FPhase%25202%2520-%2520Profit%2520and%2520Capacity.xlsx) or [download (.xlsx)](Phase%202%20-%20Profit%20and%20Capacity.xlsx)
 
